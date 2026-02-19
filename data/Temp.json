@@ -1,0 +1,110 @@
+[
+  {
+    "id": "1decad6f-5f1e-419a-b839-01d076488980",
+    "sku": "XIAO-65GB-008",
+    "name": "Xiaomi Model Max",
+    "description": "Official Xiaomi product with manufacturer warranty",
+    "category": "accessories",
+    "brand": "Xiaomi",
+    "price": 87663.0,
+    "currency": "INR",
+    "discount_percent": 10,
+    "stock": 34,
+    "is_active": true,
+    "rating": 4.3,
+    "tags": [
+      "phone",
+      "tablet",
+      "amoled"
+    ],
+    "image_urls": [
+      "https://cdn.example.com/xiaomi/front.png",
+      "https://cdn.example.com/xiaomi/back.png"
+    ],
+    "dimensions_cm": {
+      "length": 14.7,
+      "width": 16.8,
+      "height": 2.0
+    },
+    "seller": {
+      "seller_id": "54fe1904-01a3-41c5-8e11-1539ae38dc05",
+      "name": "Mi Store",
+      "email": "support@mistore.in",
+      "website": "https://www.mistore.in"
+    },
+    "created_at": "2024-08-17T00:00:00Z"
+  },
+  {
+    "id": "687aa260-1d94-4bc9-820d-6669446bafe8",
+    "sku": "ASUS-304GB-009",
+    "name": "Asus Model X",
+    "description": "Official Asus product with manufacturer warranty",
+    "category": "accessories",
+    "brand": "Asus",
+    "price": 151220.0,
+    "currency": "INR",
+    "discount_percent": 20,
+    "stock": 62,
+    "is_active": true,
+    "rating": 3.9,
+    "tags": [
+      "amoled",
+      "laptop",
+      "ssd"
+    ],
+    "image_urls": [
+      "https://cdn.example.com/asus/front.png",
+      "https://cdn.example.com/asus/back.png"
+    ],
+    "dimensions_cm": {
+      "length": 24.9,
+      "width": 14.8,
+      "height": 0.6
+    },
+    "seller": {
+      "seller_id": "ac2c128f-3353-40bf-bf14-86e8046d3db2",
+      "name": "Asus Exclusive",
+      "email": "support@asusexclusive.in",
+      "website": "https://www.asusexclusive.in"
+    },
+    "created_at": "2024-04-07T00:00:00Z"
+  },
+  {
+    "id": "638f0325-dcea-49d3-b079-1d47da2eef8a",
+    "sku": "XIAO-359GB-001",
+    "name": "Realme apple Pro",
+    "description": "string",
+    "category": "string",
+    "brand": "Apple",
+    "price": 700000.0,
+    "currency": "INR",
+    "discount_percent": 10,
+    "stock": 234,
+    "is_active": true,
+    "rating": 5.0,
+    "tags": [
+      "Realme",
+      "apple",
+      "Bomb",
+      "Japan"
+    ],
+    "image_urls": [
+      "https://example.com/"
+    ],
+    "dimensions_cm": {
+      "length": 10.0,
+      "width": 10.0,
+      "height": 10.0
+    },
+    "seller": {
+      "seller_id": "73cbdd06-5668-4e52-b172-e765f8468398",
+      "name": "Realme X9 Pro",
+      "description": "You are the Seller",
+      "email": "user@mistore.in",
+      "website": "https://example.com/"
+    },
+    "created_at": "2026-02-18T06:48:33.439566Z",
+    "final_price": 630000.0,
+    "volume_in_cm3": 1000.0
+  }
+]
